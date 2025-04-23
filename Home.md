@@ -42,11 +42,11 @@ To create a software that allows Sophia to organize and track her various projec
   
 ### UC2: Track project status 
 
- * [UC2-FR1: Sophia shall select update project status.](https://github.com/carlphelon/CS690-FinalProject/issues/10) 
+ * [UC2-FR1: Sophia can edit project statuses.](https://github.com/carlphelon/CS690-FinalProject/issues/10) 
  * [UC2-FR2: Sophia shall choose a project to track.](https://github.com/carlphelon/CS690-FinalProject/issues/11) 
  * [UC2-FR3: Sophia can set project progress status.](https://github.com/carlphelon/CS690-FinalProject/issues/12) 
  * [UC2-FR4: Sophia can set project priority status. ](https://github.com/carlphelon/CS690-FinalProject/issues/13)
- * [UC2-FR5: The system will store project statuses in a persistent way.](https://github.com/carlphelon/CS690-FinalProject/issues/14)  
+ * [UC2-FR5: The system will persistently store project statuses.](https://github.com/carlphelon/CS690-FinalProject/issues/14)  
  * [UC2-FR6: Progress status will consist of not started, started, in progress, and finished.](https://github.com/carlphelon/CS690-FinalProject/issues/15)  
  * [UC2-FR7: Priority status will consist of high, medium, low. ](https://github.com/carlphelon/CS690-FinalProject/issues/16)
  * [UC2-NF1: The UI will be user-friendly.](https://github.com/carlphelon/CS690-FinalProject/issues/17)
@@ -57,7 +57,7 @@ To create a software that allows Sophia to organize and track her various projec
 
  * [UC3-FR1: Sophia will input her desired view of the projects.](https://github.com/carlphelon/CS690-FinalProject/issues/19)
  * [UC3-FR2: System can filter projects based on a variable.](https://github.com/carlphelon/CS690-FinalProject/issues/20)
- * [UC3-FR3: The views will include all projects, projects by progress, priority, category, or name. ](https://github.com/carlphelon/CS690-FinalProject/issues/21) 
+ * [UC3-FR3: The views will include all projects, projects by progress, priority, or each category. ](https://github.com/carlphelon/CS690-FinalProject/issues/21) 
  * [UC3-NF1: The UI will be user-friendly.](https://github.com/carlphelon/CS690-FinalProject/issues/22)
  * [UC3-NF2: The system can display archived projects.](https://github.com/carlphelon/CS690-FinalProject/issues/23)
 

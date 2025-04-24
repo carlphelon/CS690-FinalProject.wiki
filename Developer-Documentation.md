@@ -33,6 +33,6 @@ This document is about how to replicate the development environment for this pro
 ## Making a release
 * Inside the solution directory
    * `dotnet publish`
-   * Copy/paste `stops.txt` file to the publish folder noted in the output of the command
+   * Copy/paste `Sophia's-Projects.txt` and `Guest-Projects.txt` file to the publish folder noted in the output of the command
    * `zip -r HobbyTrackerApp.zip *` to create the zip file of the executables
    * Create a new release in GitHub with the appropriate version number and notes
